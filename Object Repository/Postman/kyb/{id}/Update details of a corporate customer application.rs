@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebServiceRequestEntity>
+   <description></description>
+   <name>Update details of a corporate customer application</name>
+   <tag></tag>
+   <elementGuidId>dbf66197-6e26-4b00-9f48-e34572b148f0</elementGuidId>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <autoUpdateContent>true</autoUpdateContent>
+   <connectionTimeout>-1</connectionTimeout>
+   <followRedirects>false</followRedirects>
+   <httpBody></httpBody>
+   <httpBodyContent>{
+  &quot;text&quot;: &quot;{\n  \&quot;initialUser\&quot;: {\n    \&quot;address\&quot;: {\n      \&quot;line1\&quot;: \&quot;string\&quot;,\n      \&quot;city\&quot;: \&quot;string\&quot;,\n      \&quot;region\&quot;: \&quot;string\&quot;,\n      \&quot;postalCode\&quot;: \&quot;stri\&quot;,\n      \&quot;countryCode\&quot;: \&quot;s\&quot;,\n      \&quot;country\&quot;: \&quot;string\&quot;,\n      \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;,\n      \&quot;line2\&quot;: \&quot;string\&quot;\n    },\n    \&quot;birthDate\&quot;: \&quot;1964-01-08\&quot;,\n    \&quot;countryOfIssue\&quot;: \&quot;s\&quot;,\n    \&quot;email\&quot;: \&quot;EGDtrNk34@TOkZaDIViLbqlWhRvTVu.wilx\&quot;,\n    \&quot;firstName\&quot;: \&quot;strin\&quot;,\n    \&quot;iovationBlackbox\&quot;: \&quot;string\&quot;,\n    \&quot;lastName\&quot;: \&quot;string\&quot;,\n    \&quot;nationalId\&quot;: \&quot;string\&quot;,\n    \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;,\n    \&quot;role\&quot;: \&quot;string\&quot;,\n    \&quot;walletAddress\&quot;: \&quot;string\&quot;\n  },\n  \&quot;name\&quot;: \&quot;string\&quot;,\n  \&quot;address\&quot;: {\n    \&quot;line1\&quot;: \&quot;string\&quot;,\n    \&quot;city\&quot;: \&quot;string\&quot;,\n    \&quot;region\&quot;: \&quot;string\&quot;,\n    \&quot;postalCode\&quot;: \&quot;string\&quot;,\n    \&quot;countryCode\&quot;: \&quot;st\&quot;,\n    \&quot;country\&quot;: \&quot;string\&quot;,\n    \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;,\n    \&quot;line2\&quot;: \&quot;string\&quot;\n  },\n  \&quot;entity\&quot;: {\n    \&quot;name\&quot;: \&quot;string\&quot;,\n    \&quot;taxId\&quot;: \&quot;string\&quot;,\n    \&quot;registrationNumber\&quot;: \&quot;string\&quot;,\n    \&quot;website\&quot;: \&quot;string\&quot;,\n    \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;,\n    \&quot;type\&quot;: \&quot;string\&quot;,\n    \&quot;description\&quot;: \&quot;string\&quot;,\n    \&quot;expectedSpend\&quot;: \&quot;string\&quot;,\n    \&quot;industry\&quot;: \&quot;string\&quot;\n  },\n  \&quot;representatives\&quot;: [\n    {\n      \&quot;firstName\&quot;: \&quot;string\&quot;,\n      \&quot;lastName\&quot;: \&quot;string\&quot;,\n      \&quot;birthDate\&quot;: \&quot;2000-04-16\&quot;,\n      \&quot;nationalId\&quot;: \&quot;string\&quot;,\n      \&quot;countryOfIssue\&quot;: \&quot;s\&quot;,\n      \&quot;email\&quot;: \&quot;WjWbeAqWHh--PPR@KZKlZIvuYKRzADclDbvYVtvviALCYZYOh.zrt\&quot;,\n      \&quot;address\&quot;: {\n        \&quot;line1\&quot;: \&quot;strin\&quot;,\n        \&quot;city\&quot;: \&quot;string\&quot;,\n        \&quot;region\&quot;: \&quot;string\&quot;,\n        \&quot;postalCode\&quot;: \&quot;string\&quot;,\n        \&quot;countryCode\&quot;: \&quot;st\&quot;,\n        \&quot;country\&quot;: \&quot;string\&quot;,\n        \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;,\n        \&quot;line2\&quot;: \&quot;string\&quot;\n      },\n      \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;\n    },\n    {\n      \&quot;firstName\&quot;: \&quot;string\&quot;,\n      \&quot;lastName\&quot;: \&quot;string\&quot;,\n      \&quot;birthDate\&quot;: \&quot;1981-03-07\&quot;,\n      \&quot;nationalId\&quot;: \&quot;string\&quot;,\n      \&quot;countryOfIssue\&quot;: \&quot;s\&quot;,\n      \&quot;email\&quot;: \&quot;mbk5f8wU1@LvXwwKbBPczPrZxfquiJzlLe.uub\&quot;,\n      \&quot;address\&quot;: {\n        \&quot;line1\&quot;: \&quot;string\&quot;,\n        \&quot;city\&quot;: \&quot;st\&quot;,\n        \&quot;region\&quot;: \&quot;strin\&quot;,\n        \&quot;postalCode\&quot;: \&quot;string\&quot;,\n        \&quot;countryCode\&quot;: \&quot;st\&quot;,\n        \&quot;country\&quot;: \&quot;string\&quot;,\n        \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;,\n        \&quot;line2\&quot;: \&quot;string\&quot;\n      },\n      \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;\n    }\n  ],\n  \&quot;ultimateBeneficialOwners\&quot;: [\n    {\n      \&quot;firstName\&quot;: \&quot;string\&quot;,\n      \&quot;lastName\&quot;: \&quot;string\&quot;,\n      \&quot;birthDate\&quot;: \&quot;1946-06-03\&quot;,\n      \&quot;nationalId\&quot;: \&quot;string\&quot;,\n      \&quot;countryOfIssue\&quot;: \&quot;\&quot;,\n      \&quot;email\&quot;: \&quot;IFsxsJV@jYbAXniAxiKM.nyl\&quot;,\n      \&quot;address\&quot;: {\n        \&quot;line1\&quot;: \&quot;string\&quot;,\n        \&quot;city\&quot;: \&quot;string\&quot;,\n        \&quot;region\&quot;: \&quot;string\&quot;,\n        \&quot;postalCode\&quot;: \&quot;str\&quot;,\n        \&quot;countryCode\&quot;: \&quot;s\&quot;,\n        \&quot;country\&quot;: \&quot;string\&quot;,\n        \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;,\n        \&quot;line2\&quot;: \&quot;str\&quot;\n      },\n      \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;\n    },\n    {\n      \&quot;firstName\&quot;: \&quot;string\&quot;,\n      \&quot;lastName\&quot;: \&quot;string\&quot;,\n      \&quot;birthDate\&quot;: \&quot;1956-09-30\&quot;,\n      \&quot;nationalId\&quot;: \&quot;string\&quot;,\n      \&quot;countryOfIssue\&quot;: \&quot;s\&quot;,\n      \&quot;email\&quot;: \&quot;Ja74C8Hfp@zGsMLMtXbzaKdiKYKNMgKRRd.lmlb\&quot;,\n      \&quot;address\&quot;: {\n        \&quot;line1\&quot;: \&quot;string\&quot;,\n        \&quot;city\&quot;: \&quot;string\&quot;,\n        \&quot;region\&quot;: \&quot;strin\&quot;,\n        \&quot;postalCode\&quot;: \&quot;stri\&quot;,\n        \&quot;countryCode\&quot;: \&quot;\&quot;,\n        \&quot;country\&quot;: \&quot;str\&quot;,\n        \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;,\n        \&quot;line2\&quot;: \&quot;string\&quot;\n      },\n      \&quot;id\&quot;: \&quot;c56a4180-65aa-42ec-a945-5fd21dec0538\&quot;\n    }\n  ],\n  \&quot;chainId\&quot;: \&quot;string\&quot;,\n  \&quot;contractAddress\&quot;: \&quot;string\&quot;\n}&quot;,
+  &quot;contentType&quot;: &quot;application/json&quot;,
+  &quot;charset&quot;: &quot;UTF-8&quot;
+}</httpBodyContent>
+   <httpBodyType>text</httpBodyType>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-partner-code</name>
+      <type>Main</type>
+      <value>AB89DE4F</value>
+      <webElementGuid>a9c47864-7f26-4a75-939e-09cfcc715861</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-app-code</name>
+      <type>Main</type>
+      <value>AB89Dasdasdasdaddasdasd9a8d9sdas9d878s7dE4F</value>
+      <webElementGuid>1c124aa3-4701-4fe6-9b10-29eea71f3f0d</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Content-Type</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>e08c4b97-f575-4dd7-8820-3735739fbab1</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Accept</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>904395d3-c5d3-4f3d-96ac-9cce49787096</webElementGuid>
+   </httpHeaderProperties>
+   <katalonVersion>10.3.0</katalonVersion>
+   <maxResponseSize>-1</maxResponseSize>
+   <migratedVersion>5.4.1</migratedVersion>
+   <path></path>
+   <restRequestMethod>PUT</restRequestMethod>
+   <restUrl>${baseUrl}/kyb/:id</restUrl>
+   <serviceType>RESTful</serviceType>
+   <soapBody></soapBody>
+   <soapHeader></soapHeader>
+   <soapRequestMethod></soapRequestMethod>
+   <soapServiceEndpoint></soapServiceEndpoint>
+   <soapServiceFunction></soapServiceFunction>
+   <socketTimeout>-1</socketTimeout>
+   <useServiceInfoFromWsdl>true</useServiceInfoFromWsdl>
+   <variables>
+      <defaultValue>GlobalVariable.baseUrl</defaultValue>
+      <description></description>
+      <id>55b759a3-6491-45cf-a49c-e073ea7f37d2</id>
+      <masked>false</masked>
+      <name>baseUrl</name>
+   </variables>
+   <wsdlAddress></wsdlAddress>
+</WebServiceRequestEntity>

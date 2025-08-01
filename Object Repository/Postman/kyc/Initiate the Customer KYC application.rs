@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebServiceRequestEntity>
+   <description></description>
+   <name>Initiate the Customer KYC application</name>
+   <tag></tag>
+   <elementGuidId>c29b98d5-42ec-44c4-a43e-a32f24d7764d</elementGuidId>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <autoUpdateContent>true</autoUpdateContent>
+   <connectionTimeout>-1</connectionTimeout>
+   <followRedirects>false</followRedirects>
+   <httpBody></httpBody>
+   <httpBodyContent>{
+  &quot;text&quot;: &quot;{\n  \&quot;firstName\&quot;: \&quot;John\&quot;,\n  \&quot;lastName\&quot;: \&quot;Doe\&quot;,\n  \&quot;birthDate\&quot;: \&quot;1970-09-05\&quot;,\n  \&quot;walletAddress\&quot;: \&quot;0x1234...abcd\&quot;,\n  \&quot;address\&quot;: {\n    \&quot;line1\&quot;: \&quot;string\&quot;,\n    \&quot;city\&quot;: \&quot;string\&quot;,\n    \&quot;countryCode\&quot;: \&quot;s\&quot;,\n    \&quot;country\&quot;: \&quot;string\&quot;\n  },\n  \&quot;isTermOfServiceAccepted\&quot;: true,\n  \&quot;email\&quot;: \&quot;john.doe@example.com\&quot;,\n  \&quot;phoneCountryCode\&quot;: \&quot;str\&quot;,\n  \&quot;phoneNumber\&quot;: \&quot;string\&quot;,\n  \&quot;occupation\&quot;: \&quot;11-3011\&quot;,\n  \&quot;annualSalary\&quot;: 4000000,\n  \&quot;accountPurpose\&quot;: \&quot;Investment\&quot;,\n  \&quot;expectedMonthlySpend\&quot;: 10000,\n  \&quot;isWalletOwner\&quot;: true\n}&quot;,
+  &quot;contentType&quot;: &quot;application/json&quot;,
+  &quot;charset&quot;: &quot;UTF-8&quot;
+}</httpBodyContent>
+   <httpBodyType>text</httpBodyType>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-partner-code</name>
+      <type>Main</type>
+      <value>AB89DE4F</value>
+      <webElementGuid>f899ade4-97e2-4ee5-b9d2-f884a3ce5ba3</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-app-code</name>
+      <type>Main</type>
+      <value>AB89Dasdasdasdaddasdasd9a8d9sdas9d878s7dE4F</value>
+      <webElementGuid>816f75e2-af1e-4087-972b-0bae900b684c</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Content-Type</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>0905c38c-181c-4871-af9d-c748ef98de48</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Accept</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>e2621166-c354-47ba-ba02-96b39a34dd06</webElementGuid>
+   </httpHeaderProperties>
+   <katalonVersion>10.3.0</katalonVersion>
+   <maxResponseSize>-1</maxResponseSize>
+   <migratedVersion>5.4.1</migratedVersion>
+   <path></path>
+   <restRequestMethod>POST</restRequestMethod>
+   <restUrl>${baseUrl}/kyc</restUrl>
+   <serviceType>RESTful</serviceType>
+   <soapBody></soapBody>
+   <soapHeader></soapHeader>
+   <soapRequestMethod></soapRequestMethod>
+   <soapServiceEndpoint></soapServiceEndpoint>
+   <soapServiceFunction></soapServiceFunction>
+   <socketTimeout>-1</socketTimeout>
+   <useServiceInfoFromWsdl>true</useServiceInfoFromWsdl>
+   <variables>
+      <defaultValue>GlobalVariable.baseUrl</defaultValue>
+      <description></description>
+      <id>cef9ac58-9994-4437-b1bf-a5b64dd81989</id>
+      <masked>false</masked>
+      <name>baseUrl</name>
+   </variables>
+   <wsdlAddress></wsdlAddress>
+</WebServiceRequestEntity>

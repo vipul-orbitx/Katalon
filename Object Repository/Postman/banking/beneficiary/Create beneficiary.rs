@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebServiceRequestEntity>
+   <description></description>
+   <name>Create beneficiary</name>
+   <tag></tag>
+   <elementGuidId>dd94432e-fa3b-4030-ae72-16e02cfafa75</elementGuidId>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <autoUpdateContent>true</autoUpdateContent>
+   <connectionTimeout>-1</connectionTimeout>
+   <followRedirects>false</followRedirects>
+   <httpBody></httpBody>
+   <httpBodyContent>{
+  &quot;text&quot;: &quot;{\n  \&quot;name\&quot;: \&quot;Test Swift #01\&quot;,\n  \&quot;nickName\&quot;: \&quot;My Swift\&quot;,\n  \&quot;railId\&quot;: \&quot;f4d2e8a1-12ab-4b67-9c3f-56c7d93d0a3e\&quot;,\n  \&quot;purpose\&quot;: \&quot;testing\&quot;,\n  \&quot;recipientInfo\&quot;: {\n    \&quot;recipientName\&quot;: \&quot;Company LTD\&quot;,\n    \&quot;recipientAddress\&quot;: \&quot;Zeughausgasse 7a Zug, 6300 Switzerland\&quot;,\n    \&quot;recipientCountry\&quot;: \&quot;CH\&quot;,\n    \&quot;accountType\&quot;: \&quot;business\&quot;,\n    \&quot;phoneNumber\&quot;: \&quot;+15615557689\&quot;,\n    \&quot;routingCode\&quot;: \&quot;051001\&quot;,\n    \&quot;iban\&quot;: \&quot;CH2489144728951875796\&quot;,\n    \&quot;swiftCode\&quot;: \&quot;LOYDCHGGZCH\&quot;,\n    \&quot;accountNumber\&quot;: \&quot;2491947699C1\&quot;\n  }\n}&quot;,
+  &quot;contentType&quot;: &quot;application/json&quot;,
+  &quot;charset&quot;: &quot;UTF-8&quot;
+}</httpBodyContent>
+   <httpBodyType>text</httpBodyType>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-partner-code</name>
+      <type>Main</type>
+      <value>string</value>
+      <webElementGuid>f3c95a4c-aa97-4685-9988-9263d3b88f71</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-app-code</name>
+      <type>Main</type>
+      <value>string</value>
+      <webElementGuid>0f241e0f-450c-49cb-84b3-ab0bf7bd77b5</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Content-Type</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>58e992a9-ea60-4284-a6ad-9daa9f93bc90</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Accept</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>06ad2aa1-40c1-493b-84f4-67adc4834987</webElementGuid>
+   </httpHeaderProperties>
+   <katalonVersion>10.3.0</katalonVersion>
+   <maxResponseSize>-1</maxResponseSize>
+   <migratedVersion>5.4.1</migratedVersion>
+   <path></path>
+   <restRequestMethod>POST</restRequestMethod>
+   <restUrl>${baseUrl}/banking/beneficiary</restUrl>
+   <serviceType>RESTful</serviceType>
+   <soapBody></soapBody>
+   <soapHeader></soapHeader>
+   <soapRequestMethod></soapRequestMethod>
+   <soapServiceEndpoint></soapServiceEndpoint>
+   <soapServiceFunction></soapServiceFunction>
+   <socketTimeout>-1</socketTimeout>
+   <useServiceInfoFromWsdl>true</useServiceInfoFromWsdl>
+   <variables>
+      <defaultValue>GlobalVariable.baseUrl</defaultValue>
+      <description></description>
+      <id>9cc90180-0130-402a-ae9c-94219a20f6d7</id>
+      <masked>false</masked>
+      <name>baseUrl</name>
+   </variables>
+   <wsdlAddress></wsdlAddress>
+</WebServiceRequestEntity>

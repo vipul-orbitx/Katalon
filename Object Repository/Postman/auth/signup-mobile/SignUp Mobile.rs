@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebServiceRequestEntity>
+   <description></description>
+   <name>SignUp Mobile</name>
+   <tag></tag>
+   <elementGuidId>eba94cae-796a-4478-97a0-5f7e50e7bcfe</elementGuidId>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <autoUpdateContent>true</autoUpdateContent>
+   <connectionTimeout>-1</connectionTimeout>
+   <followRedirects>false</followRedirects>
+   <httpBody></httpBody>
+   <httpBodyContent>{
+  &quot;text&quot;: &quot;{\n  \&quot;verifiedToken\&quot;: \&quot;1qsde345tfdxcvbhjuytrewsdvbnhj\&quot;,\n  \&quot;referrerCode\&quot;: \&quot;ABCD1234\&quot;,\n  \&quot;mobileCountryCode\&quot;: \&quot;91\&quot;,\n  \&quot;mobile\&quot;: \&quot;9999999999\&quot;,\n  \&quot;email\&quot;: \&quot;jhon@description.com\&quot;,\n  \&quot;deviceDetail\&quot;: {\n    \&quot;imei\&quot;: \&quot;863768093627018/85\&quot;,\n    \&quot;model\&quot;: \&quot;6T\&quot;,\n    \&quot;brand\&quot;: \&quot;Realme\&quot;,\n    \&quot;sysName\&quot;: \&quot;android\&quot;,\n    \&quot;sysVersion\&quot;: \&quot;14\&quot;,\n    \&quot;oneSignalId\&quot;: \&quot;b1b3b3b3-3b3b-3b3b-3b3b-3b3b3b3b3b3b\&quot;,\n    \&quot;oneSignalUserId\&quot;: 6185.10186511201\n  }\n}&quot;,
+  &quot;contentType&quot;: &quot;application/json&quot;,
+  &quot;charset&quot;: &quot;UTF-8&quot;
+}</httpBodyContent>
+   <httpBodyType>text</httpBodyType>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-partner-code</name>
+      <type>Main</type>
+      <value>AB89DE4F</value>
+      <webElementGuid>4d240165-e31b-4193-9d98-85c62615dbec</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-app-code</name>
+      <type>Main</type>
+      <value>AB89Dasdasdasdaddasdasd9a8d9sdas9d878s7dE4F</value>
+      <webElementGuid>dade588e-5c14-479c-9cac-d8d03b55171f</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-app-version</name>
+      <type>Main</type>
+      <value>1.0.0</value>
+      <webElementGuid>380dcc9b-a7f1-4c9c-adb0-b5f8342f3b32</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Content-Type</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>11dc117f-2b9c-40bd-9014-24df8f3dba9c</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Accept</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>83a21ae0-627b-4925-9812-96812a1d1255</webElementGuid>
+   </httpHeaderProperties>
+   <katalonVersion>10.3.0</katalonVersion>
+   <maxResponseSize>-1</maxResponseSize>
+   <migratedVersion>5.4.1</migratedVersion>
+   <path></path>
+   <restRequestMethod>POST</restRequestMethod>
+   <restUrl>${baseUrl}/auth/signup-mobile</restUrl>
+   <serviceType>RESTful</serviceType>
+   <soapBody></soapBody>
+   <soapHeader></soapHeader>
+   <soapRequestMethod></soapRequestMethod>
+   <soapServiceEndpoint></soapServiceEndpoint>
+   <soapServiceFunction></soapServiceFunction>
+   <socketTimeout>-1</socketTimeout>
+   <useServiceInfoFromWsdl>true</useServiceInfoFromWsdl>
+   <variables>
+      <defaultValue>GlobalVariable.baseUrl</defaultValue>
+      <description></description>
+      <id>46f44d59-9213-4225-a8bb-f151de9dca06</id>
+      <masked>false</masked>
+      <name>baseUrl</name>
+   </variables>
+   <wsdlAddress></wsdlAddress>
+</WebServiceRequestEntity>

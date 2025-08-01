@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebServiceRequestEntity>
+   <description></description>
+   <name>Consumer Google OAuth authentication</name>
+   <tag></tag>
+   <elementGuidId>dda1543e-93c6-4a3e-b2c8-a3a7886e79f6</elementGuidId>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <autoUpdateContent>true</autoUpdateContent>
+   <connectionTimeout>-1</connectionTimeout>
+   <followRedirects>false</followRedirects>
+   <httpBody></httpBody>
+   <httpBodyContent>{
+  &quot;text&quot;: &quot;{\n  \&quot;provider\&quot;: \&quot;google\&quot;,\n  \&quot;token\&quot;: \&quot;eyJhbGciOiJSUzI1NiIsImtpZCI6IjE2NzAyN...\&quot;,\n  \&quot;deviceDetail\&quot;: {\n    \&quot;imei\&quot;: \&quot;123456789012345\&quot;,\n    \&quot;model\&quot;: \&quot;iPhone 14\&quot;,\n    \&quot;brand\&quot;: \&quot;Apple\&quot;,\n    \&quot;sysName\&quot;: \&quot;iOS\&quot;,\n    \&quot;sysVersion\&quot;: \&quot;16.5\&quot;,\n    \&quot;oneSignalId\&quot;: \&quot;12345678-1234-1234-1234-123456789012\&quot;\n  }\n}&quot;,
+  &quot;contentType&quot;: &quot;application/json&quot;,
+  &quot;charset&quot;: &quot;UTF-8&quot;
+}</httpBodyContent>
+   <httpBodyType>text</httpBodyType>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-partner-code</name>
+      <type>Main</type>
+      <value>00000000</value>
+      <webElementGuid>842bce4b-4021-47fb-93be-b534b6fff5c0</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-app-code</name>
+      <type>Main</type>
+      <value>e3d749a16484a67886bc069346ebb044</value>
+      <webElementGuid>5baa8b84-ce0b-434b-8487-0467bb49548b</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-app-version</name>
+      <type>Main</type>
+      <value>2.0.0</value>
+      <webElementGuid>b99450fc-0f5f-4b52-986b-e5aaa46b262c</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Content-Type</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>7184a643-f821-4fef-868f-9a38e6d16cf1</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Accept</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>6f547846-e0f9-45f8-b88a-f79f616b5998</webElementGuid>
+   </httpHeaderProperties>
+   <katalonVersion>10.3.0</katalonVersion>
+   <maxResponseSize>-1</maxResponseSize>
+   <migratedVersion>5.4.1</migratedVersion>
+   <path></path>
+   <restRequestMethod>POST</restRequestMethod>
+   <restUrl>${baseUrl}/auth/email/social/signup</restUrl>
+   <serviceType>RESTful</serviceType>
+   <soapBody></soapBody>
+   <soapHeader></soapHeader>
+   <soapRequestMethod></soapRequestMethod>
+   <soapServiceEndpoint></soapServiceEndpoint>
+   <soapServiceFunction></soapServiceFunction>
+   <socketTimeout>-1</socketTimeout>
+   <useServiceInfoFromWsdl>true</useServiceInfoFromWsdl>
+   <variables>
+      <defaultValue>GlobalVariable.baseUrl</defaultValue>
+      <description></description>
+      <id>751cc66b-2072-4df8-8912-dda623f5c29a</id>
+      <masked>false</masked>
+      <name>baseUrl</name>
+   </variables>
+   <wsdlAddress></wsdlAddress>
+</WebServiceRequestEntity>
